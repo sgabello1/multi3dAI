@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+replicate
+pydantic
+requests
+trimesh
+python-multipart
